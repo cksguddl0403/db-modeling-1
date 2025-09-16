@@ -13,3 +13,4 @@
 ### [2️⃣ 섹션 2 - 설계의 중요성](https://www.notion.so/Database-01_-27cfd55ecc788092861de9cebc66aa8d?pvs=21)
 
 - [데이터베이스 설계의 첫걸음](https://www.notion.so/283fd55ecc7880df95b4c3a6213bec7b?pvs=21)
+- [잘못된 설계가 부르는 재앙](https://www.notion.so/283fd55ecc788009b6e0f53c61c6c040?pvs=21)
