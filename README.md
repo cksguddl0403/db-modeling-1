@@ -14,3 +14,4 @@
 
 - [데이터베이스 설계의 첫걸음](https://www.notion.so/283fd55ecc7880df95b4c3a6213bec7b?pvs=21)
 - [잘못된 설계가 부르는 재앙](https://www.notion.so/283fd55ecc788009b6e0f53c61c6c040?pvs=21)
+- [설계의 3단계 - 개념, 논리, 물리](https://www.notion.so/3-283fd55ecc788022b556e0e5b50ee3ad?pvs=21)
