@@ -21,3 +21,4 @@
 ### [3️⃣ 섹션 3 - 개념적 모델링](https://www.notion.so/Database-02_-27cfd55ecc7881ecb591edde4306c9a2?pvs=21)
 
 - [요구 사항 분석과 핵심 요소 식별](https://www.notion.so/283fd55ecc7880038fcbf159add68ab0?pvs=21)
+- [엔티티란?](https://www.notion.so/283fd55ecc7880dd99a7e2bc23bb4103?pvs=21)
