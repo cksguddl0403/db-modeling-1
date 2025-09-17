@@ -28,3 +28,4 @@
 - [카디널리티와 참여도](https://www.notion.so/283fd55ecc78807face1f488a35bd46a?pvs=21)
 - [ERD 완성하기](https://www.notion.so/ERD-283fd55ecc78803c8880cf60f57eb021?pvs=21)
 - [연관 엔티티 - 다대다 관계 해결](https://www.notion.so/283fd55ecc78802ca856cb91187930f5?pvs=21)
+- [용어 사전](https://www.notion.so/283fd55ecc7880bdbc03f120036926cb?pvs=21)
