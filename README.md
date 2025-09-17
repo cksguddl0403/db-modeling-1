@@ -22,3 +22,4 @@
 
 - [요구 사항 분석과 핵심 요소 식별](https://www.notion.so/283fd55ecc7880038fcbf159add68ab0?pvs=21)
 - [엔티티란?](https://www.notion.so/283fd55ecc7880dd99a7e2bc23bb4103?pvs=21)
+- [엔티티 분류1](https://www.notion.so/1-283fd55ecc788016b9b4ce921fa5aebd?pvs=21)
