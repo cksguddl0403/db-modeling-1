@@ -25,3 +25,4 @@
 - [엔티티 분류1](https://www.notion.so/1-283fd55ecc788016b9b4ce921fa5aebd?pvs=21)
 - [엔티티 분류2](https://www.notion.so/2-283fd55ecc78802eb654e2b9c0e4cd15?pvs=21)
 - [속성과 식별자](https://www.notion.so/283fd55ecc78807da6bac07913123ce3?pvs=21)
+- [카디널리티와 참여도](https://www.notion.so/283fd55ecc78807face1f488a35bd46a?pvs=21)
