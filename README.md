@@ -26,3 +26,4 @@
 - [엔티티 분류2](https://www.notion.so/2-283fd55ecc78802eb654e2b9c0e4cd15?pvs=21)
 - [속성과 식별자](https://www.notion.so/283fd55ecc78807da6bac07913123ce3?pvs=21)
 - [카디널리티와 참여도](https://www.notion.so/283fd55ecc78807face1f488a35bd46a?pvs=21)
+- [ERD 완성하기](https://www.notion.so/ERD-283fd55ecc78803c8880cf60f57eb021?pvs=21)
