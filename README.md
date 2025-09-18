@@ -36,3 +36,4 @@
 
 - [실전 요구 사항 분석](https://www.notion.so/283fd55ecc78809f8060e15d7d5be6a1?pvs=21)
 - [실전 개념적 모델링 - 시작](https://www.notion.so/283fd55ecc7880ccbbc4f6414690ed34?pvs=21)
+- [실전 개념적 모델링 - ERD 작성](https://www.notion.so/ERD-283fd55ecc78801e9aaae29473d22fba?pvs=21)
