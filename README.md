@@ -35,3 +35,4 @@
 ### [4️⃣ 섹션 4 - 개념적 모델링 실습](https://www.notion.so/Database-03_-27cfd55ecc7881b58af0e54791493037?pvs=21)
 
 - [실전 요구 사항 분석](https://www.notion.so/283fd55ecc78809f8060e15d7d5be6a1?pvs=21)
+- [실전 개념적 모델링 - 시작](https://www.notion.so/283fd55ecc7880ccbbc4f6414690ed34?pvs=21)
