@@ -29,3 +29,9 @@
 - [ERD 완성하기](https://www.notion.so/ERD-283fd55ecc78803c8880cf60f57eb021?pvs=21)
 - [연관 엔티티 - 다대다 관계 해결](https://www.notion.so/283fd55ecc78802ca856cb91187930f5?pvs=21)
 - [용어 사전](https://www.notion.so/283fd55ecc7880bdbc03f120036926cb?pvs=21)
+
+---
+
+### [4️⃣ 섹션 4 - 개념적 모델링 실습](https://www.notion.so/Database-03_-27cfd55ecc7881b58af0e54791493037?pvs=21)
+
+- [실전 요구 사항 분석](https://www.notion.so/283fd55ecc78809f8060e15d7d5be6a1?pvs=21)
