@@ -45,3 +45,4 @@
 
 - [다양한 종류의 키](https://www.notion.so/283fd55ecc7880a794def0bfb6e52dd2?pvs=21)
 - [자연 키 vs 대리 키1 - 자연 키](https://www.notion.so/vs-1-283fd55ecc7880ef9652f5f45f158a7a?pvs=21)
+- [자연 키 vs 대리 키2 - 대리 키](https://www.notion.so/vs-2-283fd55ecc788046936aceb539bc0385?pvs=21)
