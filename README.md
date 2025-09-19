@@ -44,3 +44,4 @@
 ### [5️⃣ 섹션 5 - 논리적 모델링 1 : 키](https://www.notion.so/Database-04_-1-27cfd55ecc7881089ff0c8bc020b2fc8?pvs=21)
 
 - [다양한 종류의 키](https://www.notion.so/283fd55ecc7880a794def0bfb6e52dd2?pvs=21)
+- [자연 키 vs 대리 키1 - 자연 키](https://www.notion.so/vs-1-283fd55ecc7880ef9652f5f45f158a7a?pvs=21)
