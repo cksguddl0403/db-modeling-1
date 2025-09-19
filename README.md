@@ -38,3 +38,9 @@
 - [실전 개념적 모델링 - 시작](https://www.notion.so/283fd55ecc7880ccbbc4f6414690ed34?pvs=21)
 - [실전 개념적 모델링 - ERD 작성](https://www.notion.so/ERD-283fd55ecc78801e9aaae29473d22fba?pvs=21)
 - [실전 개념적 모델링 - 용어 사전 작성](https://www.notion.so/283fd55ecc7880a6b16ee74389a2294d?pvs=21)
+
+---
+
+### [5️⃣ 섹션 5 - 논리적 모델링 1 : 키](https://www.notion.so/Database-04_-1-27cfd55ecc7881089ff0c8bc020b2fc8?pvs=21)
+
+- [다양한 종류의 키](https://www.notion.so/283fd55ecc7880a794def0bfb6e52dd2?pvs=21)
