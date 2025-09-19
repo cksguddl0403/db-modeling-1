@@ -49,3 +49,4 @@
 - [자연 키 vs 대리 키3 - 성능 트레이드오프](https://www.notion.so/vs-3-283fd55ecc78807cbcd0ea4fd0ab685c?pvs=21)
 - [자연 키 vs 대리 키4 - 현대적인 설계](https://www.notion.so/vs-4-283fd55ecc7880f8b87bc4e619009964?pvs=21)
 - [복합 키 설계](https://www.notion.so/283fd55ecc7880358040ef0b4993ca50?pvs=21)
+- [다대다 관계와 복합 키](https://www.notion.so/283fd55ecc78807a906cdfb7f2bc946e?pvs=21)
