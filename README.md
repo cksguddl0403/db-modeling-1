@@ -58,3 +58,4 @@
 - [논리적 모델링 - 관계](https://www.notion.so/283fd55ecc78801b8225f00500503f29?pvs=21)
 - [참여도](https://www.notion.so/283fd55ecc78805e8f1ed812ba1d9e81?pvs=21)
 - [일대다(1:N) 다대일(N:1) 관계 - 외래 키 위치1](https://www.notion.so/1-N-N-1-1-283fd55ecc7880a5b574fdb35fb81c58?pvs=21)
+- [일대다(1:N) 다대일(N:1) 관계 - 외래 키 위치2](https://www.notion.so/1-N-N-1-2-283fd55ecc788063b972efcbf80ad7d1?pvs=21)
