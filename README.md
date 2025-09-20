@@ -56,3 +56,4 @@
 ### [6️⃣ 섹션 6 - 논리적 모델링 2 : 참여도와 일대다 관계](https://www.notion.so/Database-05_-2-27cfd55ecc78815d8dfcc385622db474?pvs=21)
 
 - [논리적 모델링 - 관계](https://www.notion.so/283fd55ecc78801b8225f00500503f29?pvs=21)
+- [참여도](https://www.notion.so/283fd55ecc78805e8f1ed812ba1d9e81?pvs=21)
