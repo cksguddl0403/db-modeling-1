@@ -60,3 +60,9 @@
 - [일대다(1:N) 다대일(N:1) 관계 - 외래 키 위치1](https://www.notion.so/1-N-N-1-1-283fd55ecc7880a5b574fdb35fb81c58?pvs=21)
 - [일대다(1:N) 다대일(N:1) 관계 - 외래 키 위치2](https://www.notion.so/1-N-N-1-2-283fd55ecc788063b972efcbf80ad7d1?pvs=21)
 - [일대다(1:N) 다대일(N:1) 관계 - 조인과 뻥튀기](https://www.notion.so/1-N-N-1-283fd55ecc78802f8933c8f4d29119ac?pvs=21)
+
+---
+
+### [7️⃣ 섹션 7 - 논리적 모델링 3 : 일대일, 다대다 관계](https://www.notion.so/Database-06_-3-27cfd55ecc7881ff924af85f4228ff90?pvs=21)
+
+- [일대일(1:1) 관계 - 시작](https://www.notion.so/1-1-283fd55ecc788066a114f45f90c35f74?pvs=21)
