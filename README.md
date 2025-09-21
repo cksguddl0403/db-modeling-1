@@ -66,3 +66,4 @@
 ### [7️⃣ 섹션 7 - 논리적 모델링 3 : 일대일, 다대다 관계](https://www.notion.so/Database-06_-3-27cfd55ecc7881ff924af85f4228ff90?pvs=21)
 
 - [일대일(1:1) 관계 - 시작](https://www.notion.so/1-1-283fd55ecc788066a114f45f90c35f74?pvs=21)
+- [일대일(1:1) 관계 - 외래 키 위치](https://www.notion.so/1-1-283fd55ecc7880a186dfd771c2c148fb?pvs=21)
