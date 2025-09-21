@@ -70,3 +70,4 @@
 - [일대일(1:1) 관계 [실습] 관계 확장의 유연성](https://www.notion.so/1-1-283fd55ecc788009b1ccc822233640f5?pvs=21)
 - [일대일(1:1) 관계 - 주 테이블에 FK](https://www.notion.so/1-1-FK-283fd55ecc7880e1b5dec523e28280b8?pvs=21)
 - [다대다(M:N) 관계 - 관계형 모델의 한계](https://www.notion.so/M-N-283fd55ecc78805f8c53e07d75412c3d?pvs=21)
+- [다대다(M:N) 관계 - 연결 테이블](https://www.notion.so/M-N-283fd55ecc7880569edac5a1a505b8b3?pvs=21)
