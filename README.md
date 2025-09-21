@@ -68,3 +68,4 @@
 - [일대일(1:1) 관계 - 시작](https://www.notion.so/1-1-283fd55ecc788066a114f45f90c35f74?pvs=21)
 - [일대일(1:1) 관계 - 외래 키 위치](https://www.notion.so/1-1-283fd55ecc7880a186dfd771c2c148fb?pvs=21)
 - [일대일(1:1) 관계 [실습] 관계 확장의 유연성](https://www.notion.so/1-1-283fd55ecc788009b1ccc822233640f5?pvs=21)
+- [일대일(1:1) 관계 - 주 테이블에 FK](https://www.notion.so/1-1-FK-283fd55ecc7880e1b5dec523e28280b8?pvs=21)
