@@ -72,3 +72,4 @@
 - [다대다(M:N) 관계 - 관계형 모델의 한계](https://www.notion.so/M-N-283fd55ecc78805f8c53e07d75412c3d?pvs=21)
 - [다대다(M:N) 관계 - 연결 테이블](https://www.notion.so/M-N-283fd55ecc7880569edac5a1a505b8b3?pvs=21)
 - [다대다(M:N) 관계 - 속성](https://www.notion.so/M-N-283fd55ecc78807dbb09d06d480b2e9c?pvs=21)
+- [다대다(M:N) 관계 - 개념적, 논리적 모델링](https://www.notion.so/M-N-283fd55ecc7880a28d11d2da5daeda9b?pvs=21)
