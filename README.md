@@ -79,3 +79,4 @@
 ### [8️⃣ 섹션 8 - 논리적 모델링 4 : 식별 관계, 비식별 관계](https://www.notion.so/Database-07_-4-27cfd55ecc788064bf52c88e1662adb7?pvs=21)
 
 - [식별 관계 vs 비식별 관계 - 개념](https://www.notion.so/vs-283fd55ecc788083a588e2db905858c1?pvs=21)
+- [식별 관계 vs 비식별 관계 - 일대다(1:N)](https://www.notion.so/vs-1-N-283fd55ecc788031afa3cf4b1bfce447?pvs=21)
