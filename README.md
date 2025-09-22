@@ -73,3 +73,9 @@
 - [다대다(M:N) 관계 - 연결 테이블](https://www.notion.so/M-N-283fd55ecc7880569edac5a1a505b8b3?pvs=21)
 - [다대다(M:N) 관계 - 속성](https://www.notion.so/M-N-283fd55ecc78807dbb09d06d480b2e9c?pvs=21)
 - [다대다(M:N) 관계 - 개념적, 논리적 모델링](https://www.notion.so/M-N-283fd55ecc7880a28d11d2da5daeda9b?pvs=21)
+
+---
+
+### [8️⃣ 섹션 8 - 논리적 모델링 4 : 식별 관계, 비식별 관계](https://www.notion.so/Database-07_-4-27cfd55ecc788064bf52c88e1662adb7?pvs=21)
+
+- [식별 관계 vs 비식별 관계 - 개념](https://www.notion.so/vs-283fd55ecc788083a588e2db905858c1?pvs=21)
