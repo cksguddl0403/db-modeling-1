@@ -82,3 +82,4 @@
 - [식별 관계 vs 비식별 관계 - 일대다(1:N)](https://www.notion.so/vs-1-N-283fd55ecc788031afa3cf4b1bfce447?pvs=21)
 - [식별 관계의 문제점](https://www.notion.so/283fd55ecc7880f8adbafe9edede36b4?pvs=21)
 - [식별 관계 vs 비식별 관계 - SQL 쿼리, 성능](https://www.notion.so/vs-SQL-283fd55ecc7880258c98fc4693b43e2c?pvs=21)
+- [식별 관계 vs 비식별 관계 - 일대일(1:1)](https://www.notion.so/vs-1-1-283fd55ecc7880fd9cc9c9a3e2046e0c?pvs=21)
