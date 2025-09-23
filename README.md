@@ -92,3 +92,4 @@
 ### [9️⃣ 섹션 9 - 논리적 모델링 실습](https://www.notion.so/Database-08_-27cfd55ecc7880c58c50f1d6b5c72c44?pvs=21)
 
 - [실전 논리적 모델링 - 시작](https://www.notion.so/283fd55ecc78808da8ffcb666efef2b2?pvs=21)
+- [실전 논리적 모델링 - ERD 작성](https://www.notion.so/ERD-283fd55ecc78808ab2c4d36be240779e?pvs=21)
