@@ -86,3 +86,9 @@
 - [식별 관계 vs 비식별 관계 - 다대다(M:N) 1](https://www.notion.so/vs-M-N-1-283fd55ecc7880e3b366e55b01f7f6eb?pvs=21)
 - [식별 관계 vs 비식별 관계 - 다대다(M:N) 2](https://www.notion.so/vs-M-N-2-283fd55ecc7880398cbfdae28db9e6fd?pvs=21)
 - [식별 관계 vs 비식별 관계 - 현대적인 설계 트렌드](https://www.notion.so/vs-283fd55ecc7880a3b9cbcc2eb943550e?pvs=21)
+
+---
+
+### [9️⃣ 섹션 9 - 논리적 모델링 실습](https://www.notion.so/Database-08_-27cfd55ecc7880c58c50f1d6b5c72c44?pvs=21)
+
+- [실전 논리적 모델링 - 시작](https://www.notion.so/283fd55ecc78808da8ffcb666efef2b2?pvs=21)
