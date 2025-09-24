@@ -93,3 +93,9 @@
 
 - [실전 논리적 모델링 - 시작](https://www.notion.so/283fd55ecc78808da8ffcb666efef2b2?pvs=21)
 - [실전 논리적 모델링 - ERD 작성](https://www.notion.so/ERD-283fd55ecc78808ab2c4d36be240779e?pvs=21)
+
+---
+
+### [🔟 섹션 10 - 정규화](https://www.notion.so/Database-09_-27cfd55ecc788021b176fec3c59a758d?pvs=21)
+
+- [정규화 - 시작](https://www.notion.so/283fd55ecc78800fa5b7e4b533f887a2?pvs=21)
