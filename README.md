@@ -100,3 +100,4 @@
 
 - [정규화 - 시작](https://www.notion.so/283fd55ecc78800fa5b7e4b533f887a2?pvs=21)
 - [제1 정규형](https://www.notion.so/1-283fd55ecc78803ca86bd47894cc3956?pvs=21)
+- [제2 정규형](https://www.notion.so/2-283fd55ecc78808494c7d2f0f9980256?pvs=21)
