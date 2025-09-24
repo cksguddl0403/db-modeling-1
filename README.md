@@ -102,3 +102,4 @@
 - [제1 정규형](https://www.notion.so/1-283fd55ecc78803ca86bd47894cc3956?pvs=21)
 - [제2 정규형](https://www.notion.so/2-283fd55ecc78808494c7d2f0f9980256?pvs=21)
 - [제3 정규형](https://www.notion.so/3-283fd55ecc7880d89b22f4563831d320?pvs=21)
+- [BCNF 정규형](https://www.notion.so/BCNF-283fd55ecc7880cea78dfcd0e021d98f?pvs=21)
