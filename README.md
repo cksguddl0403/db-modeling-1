@@ -99,3 +99,4 @@
 ### [🔟 섹션 10 - 정규화](https://www.notion.so/Database-09_-27cfd55ecc788021b176fec3c59a758d?pvs=21)
 
 - [정규화 - 시작](https://www.notion.so/283fd55ecc78800fa5b7e4b533f887a2?pvs=21)
+- [제1 정규형](https://www.notion.so/1-283fd55ecc78803ca86bd47894cc3956?pvs=21)
