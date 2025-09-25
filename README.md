@@ -115,3 +115,4 @@
 - [데이터 타입1 - 문자, 숫자, PK 타입](https://www.notion.so/1-PK-283fd55ecc7880bd960cfb70c2027aef?pvs=21)
 - [데이터 타입2 - 날짜와 시간 타입](https://www.notion.so/2-283fd55ecc7880b6863edc42a349265b?pvs=21)
 - [역정규화](https://www.notion.so/283fd55ecc7880a7b3a9ef8c7a26315d?pvs=21)
+- [테이블 정의서](https://www.notion.so/283fd55ecc7880f68e06ea35fe6edb55?pvs=21)
