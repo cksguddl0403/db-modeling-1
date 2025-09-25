@@ -110,3 +110,4 @@
 ### [1️⃣1️⃣ 섹션 11 - 물리적 모델링](https://www.notion.so/Database-09_-27cfd55ecc788021b176fec3c59a758d?pvs=21)
 
 - [물리적 모델링 개요](https://www.notion.so/283fd55ecc7880e8b005e83954190586?pvs=21)
+- [테이블 컬럼 변환 규칙1 - 기본 규칙](https://www.notion.so/1-283fd55ecc788012b278f5853e593b4f?pvs=21)
