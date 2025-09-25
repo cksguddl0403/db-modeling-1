@@ -104,3 +104,9 @@
 - [제3 정규형](https://www.notion.so/3-283fd55ecc7880d89b22f4563831d320?pvs=21)
 - [BCNF 정규형](https://www.notion.so/BCNF-283fd55ecc7880cea78dfcd0e021d98f?pvs=21)
 - [실무와 정규화](https://www.notion.so/283fd55ecc788060bf5cc21e9dfdcfa7?pvs=21)
+
+---
+
+### [1️⃣1️⃣ 섹션 11 - 물리적 모델링](https://www.notion.so/Database-09_-27cfd55ecc788021b176fec3c59a758d?pvs=21)
+
+- [물리적 모델링 개요](https://www.notion.so/283fd55ecc7880e8b005e83954190586?pvs=21)
