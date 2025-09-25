@@ -111,3 +111,4 @@
 
 - [물리적 모델링 개요](https://www.notion.so/283fd55ecc7880e8b005e83954190586?pvs=21)
 - [테이블 컬럼 변환 규칙1 - 기본 규칙](https://www.notion.so/1-283fd55ecc788012b278f5853e593b4f?pvs=21)
+- [테이블 컬럼 변환 규칙2 - 축약어와 단수 복수](https://www.notion.so/2-283fd55ecc78802bb514ceed0bf0efb1?pvs=21)
