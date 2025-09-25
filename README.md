@@ -114,3 +114,4 @@
 - [테이블 컬럼 변환 규칙2 - 축약어와 단수 복수](https://www.notion.so/2-283fd55ecc78802bb514ceed0bf0efb1?pvs=21)
 - [데이터 타입1 - 문자, 숫자, PK 타입](https://www.notion.so/1-PK-283fd55ecc7880bd960cfb70c2027aef?pvs=21)
 - [데이터 타입2 - 날짜와 시간 타입](https://www.notion.so/2-283fd55ecc7880b6863edc42a349265b?pvs=21)
+- [역정규화](https://www.notion.so/283fd55ecc7880a7b3a9ef8c7a26315d?pvs=21)
