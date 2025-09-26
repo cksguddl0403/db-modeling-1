@@ -128,3 +128,4 @@
 - [쇼핑몰 DDL과 DB 만들기](https://www.notion.so/DDL-DB-283fd55ecc78806d800fc25218a65baf?pvs=21)
 - [물리적 모델 - ERD 자동 생성](https://www.notion.so/ERD-283fd55ecc7880da826ee5c5daad6862?pvs=21)
 - [쇼핑몰 기능 확인1](https://www.notion.so/1-283fd55ecc788006ab4bc413dc0f9400?pvs=21)
+- [쇼핑몰 기능 확인2](https://www.notion.so/2-283fd55ecc7880e485bdfdfbd8a70981?pvs=21)
