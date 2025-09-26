@@ -125,3 +125,4 @@
 - [인덱스 설계 - 실습](https://www.notion.so/283fd55ecc78809d982be07cc54789a3?pvs=21)
 - [역정규화 - 실습](https://www.notion.so/283fd55ecc78808d85e8e0c6479423e4?pvs=21)
 - [쇼핑몰 테이블 정의서](https://www.notion.so/283fd55ecc788001857fe2d035281871?pvs=21)
+- [쇼핑몰 DDL과 DB 만들기](https://www.notion.so/DDL-DB-283fd55ecc78806d800fc25218a65baf?pvs=21)
