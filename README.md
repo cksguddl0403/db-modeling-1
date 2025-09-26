@@ -122,3 +122,4 @@
 ### [1️⃣2️⃣ 섹션 12 - 물리적 모델링 - 실습](https://www.notion.so/Database-09_-27cfd55ecc788021b176fec3c59a758d?pvs=21)
 
 - [물리적 모델링 - 실습 시작](https://www.notion.so/283fd55ecc78808295ddf7f1fb824464?pvs=21)
+- [인덱스 설계 - 실습](https://www.notion.so/283fd55ecc78809d982be07cc54789a3?pvs=21)
