@@ -116,3 +116,9 @@
 - [데이터 타입2 - 날짜와 시간 타입](https://www.notion.so/2-283fd55ecc7880b6863edc42a349265b?pvs=21)
 - [역정규화](https://www.notion.so/283fd55ecc7880a7b3a9ef8c7a26315d?pvs=21)
 - [테이블 정의서](https://www.notion.so/283fd55ecc7880f68e06ea35fe6edb55?pvs=21)
+
+---
+
+### [1️⃣2️⃣ 섹션 12 - 물리적 모델링 - 실습](https://www.notion.so/Database-09_-27cfd55ecc788021b176fec3c59a758d?pvs=21)
+
+- [물리적 모델링 - 실습 시작](https://www.notion.so/283fd55ecc78808295ddf7f1fb824464?pvs=21)
